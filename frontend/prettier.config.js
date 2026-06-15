@@ -5,5 +5,5 @@ export default {
   printWidth: 100,
   tabWidth: 2,
   // Vue-specific
-  htmlWhitespaceSensitivity: 'ignore',
+  // htmlWhitespaceSensitivity: 'ignore',
 };

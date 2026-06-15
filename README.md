@@ -22,3 +22,29 @@ In separate cli tab
 navigate to frontend
 Install the packages `npm install`
 Then run `npm run dev`
+
+## Things I would like to improve upon
+
+- Search
+  - Add a fuzzy search
+  - include the optional provider identifiers
+
+- In Network
+  - Include the provider_references within the results
+
+- UI
+  - Back button / home button
+
+- Testing
+  - Go testing with Testify
+  - Front-end testing with Vitest
+
+## Thoughts
+
+This was a fantastic experience — I spent roughly 7 hours on the project, most of it on the API.
+Coming from 5 years as a frontend engineer (with an earlier full-stack background in Laravel and Vue),
+I was familiar with the concepts but new to implementing them in Go. I'm happy with how it came
+together, particularly the streaming JSON parser and cache layer, and I see clear room to improve
+performance further.
+
+I gave the frontend a bit of polish using PrimeVue. I hope you enjoy it!

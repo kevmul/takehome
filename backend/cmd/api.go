@@ -4,6 +4,7 @@ import (
 	"log"
 	"net/http"
 	"take-home-challenge/internal/fidelis"
+	innetwork "take-home-challenge/internal/in_network"
 	"time"
 
 	"github.com/gin-gonic/gin"
@@ -14,6 +15,10 @@ func (app *application) mount() http.Handler {
 
 	fidelisHandler := fidelis.NewHandler()
 	router.GET("/api", fidelisHandler.ListPlans)
+
+	inNetworkHandler := innetwork.NewHandler()
+	router.GET("/api/plan/:plan-id", inNetworkHandler.ListNetwork)
+	router.POST("/api/plan/:plan-id/search", inNetworkHandler.SearchNetwork)
 
 	return router
 }
